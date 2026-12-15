@@ -1,3 +1,5 @@
+//Activity 3 User Input and FlatList
+
 import React, { useState } from 'react';
 import {
   StyleSheet,
