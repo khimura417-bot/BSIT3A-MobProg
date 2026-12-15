@@ -1,3 +1,5 @@
+// Activity 1.2 OOP Recap
+
 // Object literals (2)
 const companyMeta = { name: "DevCorp", year: 2026 };
 const taxRules = { rate: 0.15, deduction: 500 };
