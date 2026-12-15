@@ -1,3 +1,5 @@
+//Activity 7: Building a Persistent Notes or To-Do App
+
 import React, { useState, useEffect } from 'react';
 import {
   View,
