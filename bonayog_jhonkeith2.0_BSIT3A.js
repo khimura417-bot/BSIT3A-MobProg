@@ -1,3 +1,5 @@
+// Activity 2 Static App UI
+
 import React from 'react';
 import {
   StyleSheet,
