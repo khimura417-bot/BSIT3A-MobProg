@@ -1,3 +1,5 @@
+//Activity 5: Fetching External Data (Single-Screen Exercise)
+
 import React, { useState, useEffect } from 'react';
 import { View, Text, ScrollView, StyleSheet } from 'react-native';
 
