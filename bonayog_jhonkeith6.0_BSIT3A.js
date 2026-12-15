@@ -1,3 +1,5 @@
+//Activity 6: Multi-Tab Application with Shared State
+
 import React, { createContext, useContext, useState } from 'react';
 import {
   View,
