@@ -1,3 +1,5 @@
+//Activity 1.3 Javascript Essentials
+
 // ==========================================
 // 10 CONST VARIABLES (Fixed values)
 // ==========================================
