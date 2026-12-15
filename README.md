@@ -1,4 +1,4 @@
-# BSIT3A-Acts
+# BSIT3A-MobProg
 
 This repository contains my compiled JavaScript activities and exercises for our major course output.
 
