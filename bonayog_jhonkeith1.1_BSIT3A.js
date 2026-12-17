@@ -1,4 +1,4 @@
-//Activity 1.1 Procedural Recap
+//Activity 1.1 Procedural Recap :)
 
 // ==========================================
 // 1. VARIABLES (Minimum 3)
